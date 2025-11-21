@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html>
+
+    <head>
+        <title>Ly's Portfolio</title>
+        <link rel="stylesheet" href="style.css">
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+    const sections = document.querySelectorAll("section");
+
+    const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+            const section = entry.target;
+
+            if (entry.isIntersecting) {
+                section.classList.add("fade-in");
+                section.classList.remove("fade-out");
+            } else {
+                section.classList.add("fade-out");
+                section.classList.remove("fade-in");
+            }
+        });
+    }, { threshold: 0.25 }); // Keep overlap smooth
+
+    sections.forEach(section => {
+        section.classList.add("fade-section");
+        observer.observe(section);
+    });
+});
+</script>
+
+
+
+    </head>
+  <body>
+<section class="home parallax">
+      <div class="ellipse"></div>
+        <div class="portfolio-text">PORTFOLIO</div>
+          <div class="left-labels">
+              <div>UI</div>
+              <div>UX</div>
+              <div>WEB</div>
+          </div>
+          <div class="right-label">
+            <div>DESI</div>
+            <div>GNER</div>
+          </div>
+            <img src= "img/Main.png" class="main-img">
+</section>
+<section class="About-Me parallax" id="abt-me">
+  <div class="about-text">ABOUT ME</div>
+  <div class="about-container">
+    <div class="doll-me">
+      <img src="img/Doll meh.png" width="400px" height="720px">
+    </div>
+    <div class="about-content">
+      <div class="box1">
+        <p>I am Lyka Manzanilla, currently studying bachelor of science in information technology. 
+        I’m a graphic design student, Visual creator and aspiring ui/ux designer. I believe good design tells a story. </p>
+      </div>
+      <div class="box2">
+        <p>I’ve always loved combining art and technology, and graphic design became the 
+        perfect way for me to turn imagination into something people can see and feel.</p>
+      </div>
+      <div class="box3">
+        <p>Outside of design, you’ll often find me lost in a good book, exploring new places, hiking trails, or behind a camera.</p>
+      </div>
+      <div class="about-btn">
+        <a href="https://youtu.be/B82CbzxDA4U" target="_blank"><button class="btn1" >WATCH ME!!!</button></a>
+        <button class="btn2" onclick="window.location.href='cv.html'">VIEW CV</button>
+      </div>
+   </div>
+  </div>
+</section>
+<section class="skills parallax">
+<h1>TECHNICAL & SOFT SKILLS</h1>
+<div class="table-wrapper">
+    <div>
+      <table class="left-table">
+        <tr><td><img src="img/adobr.png" class="icons"></td><td><div class="icon-text">ADOBE PHOTOSHOP</div></td></tr>
+        <tr><td><img src="img/figma.png" class="icons"></td><td><div class="icon-text">FIGMA</div></td></tr>
+        <tr><td><img src="img/canva.png" class="icons"></td><td><div class="icon-text">CANVA</div></td></tr>
+        <tr><td><img src="img/vscode.png" class="icons"></td><td><div class="icon-text">VS CODE</div></td></tr>
+        <tr><td><img src="img/mysql.png" class="icons"></td><td><div class="icon-text">MY SQL</div></td></tr>
+      </table>
+    </div>
+
+    <div class="right-table">
+        <span>GRAPHICS DESIGN<BR><p>Creating visually appealing designs and layouts that communicate messages clearly and creatively.</p></span>
+        <span>UI/UX DESIGN<BR><p>Designing simple, intuitive interfaces focused on improving user experience and usability.</p></span>
+        <span>WEB DESIGN<BR><p>Building responsive website layouts with attention to both function and visual consistency</p></span>
+        <span>BRANDING<BR><p>Developing cohesive brand identities through logos, color palettes, and design systems.</p></span>
+
+        </div>
+</div>
+</section>
+<section class="project parallax">
+  <h1>PROJECTS</h1>
+  <div class="container">
+    <div class="slider-wrapper">
+        <div class="slider">
+            <img id="slide-1" src="img/Kiosk.png" alt="slide 1"/>
+            <img id="slide-2" src="img/STREAMLY.png" alt="slide 2"/>
+            <img id="slide-3" src="img/Kupz.png" alt="slide 3"/>
+            <img id="slide-4" src="img/Prelim Logo.png" alt="slide 4"/>
+            <img id="slide-6" src="img/Social Media Ad.png" alt="slide 5"/>
+            <img id="slide-6" src="img/Newsletter Header.png" alt="slide 6"/>
+            <img id="slide-7" src="img/Typography.png" alt="slide 7"/>
+            <img id="slide-8" src="img/Magazine.png" alt="slide 8"/>
+            <img id="slide-9" src="img/Drawing.png" alt="slide 9"/>
+            <img id="slide-10" src="img/Flyer.png" alt="slide 10"/>
+            <img id="slide-11" src="img/Poster.png" alt="slide 11"/>
+            <img id="slide-12" src="img/Mood Board.png" alt="slide 12"/>
+
+        </div>
+    <div class="slider-nav" id="sliderNav">
+        <a href="#slide-1" ></a>
+        <a href="#slide-2" ></a>
+        <a href="#slide-3" ></a>
+        <a href="#slide-4" ></a>
+        <a href="#slide-5" ></a>
+        <a href="#slide-6" ></a>
+        <a href="#slide-7" ></a>
+        <a href="#slide-8" ></a>
+        <a href="#slide-9" ></a>
+        <a href="#slide-10" ></a>
+        <a href="#slide-11" ></a>
+        <a href="#slide-12" ></a>
+    </div>
+
+    </div>
+  </div>
+</section>
+<section class="contacts parallax">
+<div class="contacts-text">CONTACT ME</div>
+    <div class="contact-container">
+      <table class="contacts-table">
+        <tr><td><img src="img/IG.png" class="qr">
+        </td><td><img src="img/email.png" class="qr"></td>
+      </tr>
+      <tr>
+        <td><button class="button" onclick="window.open('https://www.instagram.com/lymnznll', '_blank')">🔗 Instagram</button></a></td>
+        <td><button class="button" onclick="window.open('mailto:l.manzanillaa@gmail.com?subject=Graphic Design Inquiry', '_blank')">🔗 Email</button></td>
+      </tr>
+        <tr>
+          <td><img src="img/TG.png" class="qr"></td>
+          <td><img src="img/GIT.png" class="qr"></td>
+        </tr>
+        <tr>
+          <td><button class="button" onclick="window.open('https://t.me/scrtflsly', '_blank')">🔗 Telegram</button></td>
+          <td><button class="button" onclick="window.open('https://github.com/Lykamnznll', '_blank')">🔗 Github</button></td>
+        </tr>
+      </table>
+      <img src="img/Mask group.png" class="mask-img">
+</div>
+</section>
+<section class="footer">
+<div class="footer-table">
+  <table>
+    <tr><td><img src="img/logo.png" class="logo"></td></tr>
+    <tr><td class="footer-text-1">Made with love (and coffee)</td></tr>
+    <tr><td class="footer-text-2">© 2025 Lyka Manzanilla. All rights reserved.</td></tr>
+  </table>
+</div>
+</section>
+  </body>
+</html>
